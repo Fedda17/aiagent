@@ -1,5 +1,4 @@
 from os import path, listdir
-from config import  MAX_CHARS
 
 def get_files_info(working_directory, directory="."):
     try:
